@@ -54,7 +54,7 @@ design a Semi-Automatic machine which should be less weighted,it should be porta
 ## Establish Functions
 Step 1:Prepare a list of design functions
 
-### Function tree
+### 1.5 Function tree
 <img src="https://github.com/CEER-G/G2/blob/main/func%20tree.jpg">
 
 
