@@ -57,4 +57,18 @@ Step 1:Prepare a list of design functions
 ### 1.5 Function tree
 <img src="https://github.com/CEER-G/G2/blob/main/func%20tree.jpg">
 
+# Activity 1
+|SI.No|function from user perspective|functions from designer perspective|
+|-----|-------------|-----------|
+|1|Machine should have card holder|Machine should be semi automatic|
+|2|Machine should be automated|Machine should be of 1kg weight|
+|3|Machine should be child friendly|speed of machine should be controlled|
+|4|Machine should be user friendly|machine should be energy efficient|
+|5|machine should be of low cost|machine is designed for playing purpose|
+|6|Machine should be of low maintainance|machine is operated by single person|
+|7|Machine should be precise while distribution of cards|machine should run on battery|
+|8|machine should be portable|machine can be controlled using mobile|
+|9|machine should not heat easily|price of the machine will be Rs 3000|
+
+
 
