@@ -40,5 +40,14 @@ Step 1:Prepare a list of design objectives
 ### problem definition version 1.1 :-
 Design a semi-Automatic card dispensing mavchine machine that should rotate accordingly and dispense one card at a time.
 ### 1.4 Identify contraints 
+Step 1:Prepare a list of design constraints
+|si.No|Constraints|
+|-----|-----------|
+|1|Machine should be less weighted|
+|2|Dimensions:1ft*1ft*1ft|
+|3|Machine should should dispense one card at a time|
+|4|cards of size:7cm*5cm can be dispensed|
+|5|Machine should work for atleast 1 hour|
+|6|Cost of machine should not exceed Rs3000|
 
 
