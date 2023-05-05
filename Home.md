@@ -20,4 +20,14 @@ An Automatic card dispensing machine.
 |14|Does the machine use lots of energy?|no||yes|
 |15|What other features can be included?|multiple cards can be displayed||yes|
 |16|Can the machine be operated through mobile|yes||yes|
-|17|How can we swith on the machine?|through mobile|yes|
+|17|How can we switch on the machine?|through mobile|yes|
+### 1.2 Basic Survey and requirements
+|si.No|observation from surveys|Requirements|
+|-----|-----------------------|-----------|
+|1|weight of the machine|it should be easy to carry and transport|
+|2|No of operations|Machine should rotate accordingly to dispense cards|
+|3|Cost|Machine should be built with minimum budget|
+|4|No of cards to be dispensed|The machine should dispense one card at atime|
+|5|Material to be used|Materials used to built<must be non toxic and light weight|
+
+
