@@ -49,5 +49,9 @@ Step 1:Prepare a list of design constraints
 |4|cards of size:7cm*5cm can be dispensed|
 |5|Machine should work for atleast 1 hour|
 |6|Cost of machine should not exceed Rs3000|
+### Problem definitions version 1.2:-
+design a Semi-Automatic machine which should be less weighted,it should be portable,should be sble to dispense one card at a time,should be user friendly,budged to build the machine should not exceed Rs3000 and it should be able to work for atleast one hour.
+## Establish Functions
+Step 1:Prepare a list of design functions
 
 
