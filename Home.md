@@ -29,5 +29,16 @@ An Automatic card dispensing machine.
 |3|Cost|Machine should be built with minimum budget|
 |4|No of cards to be dispensed|The machine should dispense one card at atime|
 |5|Material to be used|Materials used to built<must be non toxic and light weight|
+### Identifying Client's Objectives
+Step 1:Prepare a list of design objectives
+|si.No|Objectives|
+|-----|---------|
+|1|Machine should be semi-Automatic|
+|2|Machine should be Portable|
+|3|Machine shound be user friendly|
+|4|Machine should dispense cards|
+### problem definition version 1.1 :-
+Design a semi-Automatic card dispensing mavchine machine that should rotate accordingly and dispense one card at a time.
+### 1.4 Identify contraints 
 
 
