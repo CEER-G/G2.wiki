@@ -70,6 +70,27 @@ Step 1:Prepare a list of design functions
 |8|machine should be portable|machine can be controlled using mobile|
 |9|machine should not heat easily|price of the machine will be Rs 3000|
 
+### 2.1 Establishing Means-Morphological Chart
+
+|SI.no| Subfunctions | mean1 | mean2 | mean3 | mean4 |
+|-----|--------------|-------|-------|-------|-------------|
+|1| Card holding unit| Squarebox | Roundbox | Triangularbox | a pin to hold |
+| | |![sq1](https://user-images.githubusercontent.com/131399433/236663740-6cccde71-8e60-4930-bef0-cb34bac177b1.jpg)|![roundbox](https://user-images.githubusercontent.com/131399433/236664208-5f3426bd-649c-4c84-b1d4-83713eeb0b5b.jpg)|![3-106](https://user-images.githubusercontent.com/131399433/236664377-2549389e-5c11-4204-8bbd-6886e3d9eb8b.png)| |
+|2|Rotation of the Machine | Dc motor | Stepper motor | Servo motor | Capper |
+| | |![51+9dm50prL _SX342_](https://user-images.githubusercontent.com/131399433/236664586-13f02110-3782-4c9b-889d-99a1ec15f1f1.jpg)|![steppermotor](https://user-images.githubusercontent.com/131399433/236664652-5e755d59-c95d-425c-9f37-973e0ec281d3.jpg)|![0009765_1-kw-1000-rpm-brushless-ac-servo-motor_550](https://user-images.githubusercontent.com/131399433/236664834-dac7aa2e-2d17-4121-b03a-f7a0f16add70.jpg)|   |
+|3|Distribution of cards | Rotating wheel|Conveyer belt |motor| |
+| | |![41G2KK74b0L _SY445_](https://user-images.githubusercontent.com/131399433/236665673-700570f0-744e-4a61-b4fa-edcdc5e0117f.jpg)|![41nRR30nfnL _SX466_](https://user-images.githubusercontent.com/131399433/236665726-e222c325-be20-457c-b3f9-17fd53fdaf24.jpg)| | |
+|4| Indication | Buzzer | LCD Screen | Speaker | LED Indicator |
+| | | ![buzzer](https://user-images.githubusercontent.com/131399433/236665938-da9b05a1-9e8f-471b-924b-26f2ea7bf7fa.jpg)|![IMG_4873_edit-1000x1000](https://user-images.githubusercontent.com/131399433/236666039-f2f80f0b-6d9b-48dd-bcff-2e9ea8c4af8b.JPG)|![speaker](https://user-images.githubusercontent.com/131399433/236666144-2f141db9-c33a-4491-b10b-c28defe065a3.jpg)|![61gZtYpzG5S _SY450_](https://user-images.githubusercontent.com/131399433/236666275-fff96dbf-7d28-4e7c-ace0-c972e6ef85c9.jpg)|
+
+
+
+
+
+
+
+
+
 
 
 
