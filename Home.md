@@ -101,6 +101,16 @@ Step 1:Prepare a list of design functions
 | | | ![buzzer](https://user-images.githubusercontent.com/131399433/236665938-da9b05a1-9e8f-471b-924b-26f2ea7bf7fa.jpg)|![IMG_4873_edit-1000x1000](https://user-images.githubusercontent.com/131399433/236666039-f2f80f0b-6d9b-48dd-bcff-2e9ea8c4af8b.JPG)|![speaker](https://user-images.githubusercontent.com/131399433/236666144-2f141db9-c33a-4491-b10b-c28defe065a3.jpg)|![61gZtYpzG5S _SY450_](https://user-images.githubusercontent.com/131399433/236666275-fff96dbf-7d28-4e7c-ace0-c972e6ef85c9.jpg)|
 
 
+
+## 2.6 Concept Generation
+### 2.6.1 Concept 1
+<img src ="https://github.com/CEER-G/G2/blob/main/image2.jpg">
+### 2.6.2 Concept 2
+<img src ="https://github.com/CEER-G/G2/blob/main/image4.jpg">
+### 2.6.3 Concept 3
+<img src ="https://github.com/CEER-G/G2/blob/main/image3.jpg">
+### 2.6.4 Concept 4
+<img src ="https://github.com/CEER-G/G2/blob/main/image1.jpg">
 ### 2.2 pugh chart
 Design   Objectives | Weights | Belt system | Stepper motor | Servo motor | DC motor
 -- | -- | -- | -- | -- | --
@@ -113,15 +123,6 @@ space | 8 | Datum | - | - | +
 Score(+) |   | 0 | 57 | 31 | 32
 Score (-) |   | 0 | 8 | 30 | 33
 Total |   | 0 | 49 | 1 |-1
-## 2.6 Concept Generation
-### 2.6.1 Concept 1
-<img src ="https://github.com/CEER-G/G2/blob/main/image2.jpg">
-### 2.6.2 Concept 2
-<img src ="https://github.com/CEER-G/G2/blob/main/image4.jpg">
-### 2.6.3 Concept 3
-<img src ="https://github.com/CEER-G/G2/blob/main/image3.jpg">
-### 2.6.4 Concept 4
-<img src ="https://github.com/CEER-G/G2/blob/main/image1.jpg">
   
 
 
