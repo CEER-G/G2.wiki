@@ -52,6 +52,14 @@ Step 1:Prepare a list of design constraints
 ### Problem definitions version 1.2:-
 design a Semi-Automatic machine which should be less weighted,it should be portable,should be sble to dispense one card at a time,should be user friendly,budged to build the machine should not exceed Rs3000 and it should be able to work for atleast one hour.
 ## Establish Functions
+
+|SI.no|  Functions  |
+|-----|-------------|
+|1| Holding the cards|
+|2| Rotating the machine |
+|3| Card dispensing |
+|4| Indicate the process has been completed to the user |
+
 Step 1:Prepare a list of design functions
 
 ### 1.5 Function tree
