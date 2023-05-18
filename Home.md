@@ -115,7 +115,13 @@ Score (-) |   | 0 | 8 | 30 | 33
 Total |   | 0 | 49 | 1 |-1
 ## 2.6 Concept Generation
 ### 2.6.1 Concept 1
-<img scr ="https://github.com/CEER-G/G2/blob/main/image2.jpg">
+<img src ="https://github.com/CEER-G/G2/blob/main/image2.jpg">
+### 2.6.2 Concept 2
+<img src ="https://github.com/CEER-G/G2/blob/main/image4.jpg">
+### 2.6.3 Concept 3
+<img src ="https://github.com/CEER-G/G2/blob/main/image3.jpg">
+### 2.6.4 Concept 4
+<img src ="https://github.com/CEER-G/G2/blob/main/image1.jpg">
   
 
 
