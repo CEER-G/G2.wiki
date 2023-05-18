@@ -112,7 +112,11 @@ maintainance | 4 | Datum | ++ | - | --
 space | 8 | Datum | - | - | +
 Score(+) |   | 0 | 57 | 31 | 32
 Score (-) |   | 0 | 8 | 30 | 33
-Total |   | 0 | 49 | 1 | -1
+Total |   | 0 | 49 | 1 |-1
+## 2.6 Concept Generation
+### 2.6.1 Concept 1
+  
+
 
 
 
