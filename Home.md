@@ -1,4 +1,11 @@
-# Intruduction of team members. 
+# Intruduction of team members.
+|Si.no| Name |Roll no | Photo |
+|-----|------|--------|-------|
+| 01 | Snehal | 703 | |
+| 02 | vilas | 711 | |
+| 03 | HBilal | 716 | |
+| 04 | Saniya | 729 | |
+
 # 1.Problem Definition
 ## Need Statemant:
 An Automatic card dispensing machine.
