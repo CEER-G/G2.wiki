@@ -1,4 +1,5 @@
- # 1.Problem Definition
+# Intruduction of team members. 
+# 1.Problem Definition
 ## Need Statemant:
 An Automatic card dispensing machine.
 ### 1.1 Question and answer
