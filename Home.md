@@ -112,17 +112,17 @@ Step 1:Prepare a list of design functions
 ### 2.6.4 Concept 4
 <img src ="https://github.com/CEER-G/G2/blob/main/image1.jpg">
 ### 2.2 pugh chart
-Design Objectives | Weights | Belt system | Stepper motor | Servo motor | DC motor
--- | -- | -- | -- | -- | --
-asthetic | 9 | Datum | ++ | -- | --
-installation | 7 | Datum | + | + | -
-safety | 9 | Datum | ++ | ++ | ++
-Ease of use | 6 | Datum | + | + | +
-maintainance | 4 | Datum | ++ | - | --
-space | 8 | Datum | - | - | +
-Score(+) |   | 0 | 57 | 31 | 32
-Score (-) |   | 0 | 8 | 30 | 33
-Total |   | 0 | 49 | 1 |-1
+|Design Objectives|Weights|Belt system|Stepper motor|Servo motor|DC motor|
+|-----------------|-------|-------------|--------------|-------------|-------|
+|asthetic | 9 | Datum | ++ | -- | --|
+|installation | 7 | Datum | + | + | -|
+|safety | 9 | Datum | ++ | ++ | ++|
+|Ease of use | 6 | Datum | + | + |+|
+|maintainance | 4 | Datum | ++ | - | --|
+|space | 8 | Datum | - | - | +|
+|Score(+) |   | 0 | 57 | 31 | 32|
+|Score (-) |   | 0 | 8 | 30 | 33|
+|Total |   | 0 | 49 | 1 |-1|
   
 
 
