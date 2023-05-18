@@ -8,7 +8,7 @@
 
 # 1.Problem Definition
 ## Need Statemant:
-An Automatic card dispensing machine.
+An Automatic dispensing machine.
 ### 1.1 Question and answer
 |SI.No|Questions|Answer|Objectives|Functions|Constraints|
 |-----|---------|------|---------|---------|-----------|
