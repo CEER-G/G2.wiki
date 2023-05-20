@@ -104,13 +104,14 @@ Step 1:Prepare a list of design functions
 
 ## 2.6 Concept Generation
 ### 2.6.1 Concept 1
-<img src ="https://github.com/CEER-G/G2/blob/main/image2.jpg">
+<img src ="https://github.com/CEER-G/G2/blob/main/image2.jpg" height=500px width=500px/>|
+>
 ### 2.6.2 Concept 2
-<img src ="https://github.com/CEER-G/G2/blob/main/image4.jpg">
+<img src ="https://github.com/CEER-G/G2/blob/main/image4.jpg " height=500px width=500px/>|>
 ### 2.6.3 Concept 3
-<img src ="https://github.com/CEER-G/G2/blob/main/image3.jpg">
+<img src ="https://github.com/CEER-G/G2/blob/main/image3.jpg" height=500px width=500px/>|>
 ### 2.6.4 Concept 4
-<img src ="https://github.com/CEER-G/G2/blob/main/image1.jpg">
+<img src ="https://github.com/CEER-G/G2/blob/main/image1.jpg" height=500px width=500px/>|>
 ### 2.2 pugh chart
 |Design Objectives|Weights|Belt system|Stepper motor|Servo motor|DC motor|
 |-----------------|-------|-------------|--------------|-------------|-------|
