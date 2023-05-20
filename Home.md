@@ -3,10 +3,10 @@
 # Automatic Dispensing Machine
 
 ## Mentor : Prof. Sachidananda T G
-### * Snehal C Gaonkar
-### * Vilas
-### * Hbilal
-### * Saniya
+* Snehal C Gaonkar
+* Vilas
+* Hbilal
+* Saniya
 
 
 
