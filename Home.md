@@ -1,6 +1,4 @@
 Welcome to the G2 wiki!
-
-# TEAM-G2
 # Introduction of team members
 
 |Si.no| Name |Roll no | Photo |
