@@ -1,4 +1,4 @@
-# Intruduction of team members.
+# Introduction of team members.
 |Si.no| Name |Roll no | Photo |
 |-----|------|--------|-------|
 | 01 | Snehal | 703 | |
